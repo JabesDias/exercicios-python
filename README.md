@@ -10,6 +10,7 @@ Este repositório reúne as principais funções, métodos e estruturas básicas
 | :--- | :--- | :--- |
 | `print()` | Exibe mensagens ou valores no terminal. | `print("Olá, mundo!")` |
 | `input()` | Lê uma entrada do usuário pelo teclado (sempre retorna `str`). | `nome = input("Seu nome: ")` |
+| `input().split()` | Lê vários valores na mesma linha separados por espaço e os divide em uma lista. | `a, b, c = input().split()` |
 
 ---
 
